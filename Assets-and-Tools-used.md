@@ -8,3 +8,4 @@
 * VisualStudio
 * Audacity
 * Inkscape
+* paint.net
